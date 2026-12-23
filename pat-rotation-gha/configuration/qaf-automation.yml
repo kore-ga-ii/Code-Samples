@@ -1,0 +1,14 @@
+# Repo to apply changes to
+repo: 'qaf-automation'
+
+# Secret to target
+target-secret: 'GH_PAT_EC2_RUNNER_READ_ONLY'
+
+# Repo permissions for the created token
+# https://docs.github.com/en/free-pro-team@latest/rest/apps/apps?apiVersion=2022-11-28#create-an-installation-access-token-for-an-app
+permissions:
+  actions: read
+  administration: write
+  contents: read
+  deployments: read
+  statuses: read
