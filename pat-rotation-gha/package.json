@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "Derek Jewell (derek.jewell@slickdeals.net)",
+  "author": "Me",
   "license": "DWTFYW",
   "dependencies": {
     "@octokit/rest": "^20.0.2",
